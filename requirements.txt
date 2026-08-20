@@ -1,0 +1,2 @@
+foundry-local-sdk-winml==1.2.4
+openai==2.53.0

@@ -1,0 +1,5 @@
+Python is a high-level programming language commonly used in artificial intelligence and machine learning projects.
+
+Python has a large ecosystem of libraries for data processing, machine learning, natural language processing, and web development.
+
+Foundry Local provides a Python SDK that allows developers to run AI models directly from Python applications.

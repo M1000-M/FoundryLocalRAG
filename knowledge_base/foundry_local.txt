@@ -1,0 +1,4 @@
+Foundry Local is a Microsoft technology that allows AI models to run directly on a local device.
+It can run models without sending user data to the cloud.
+Foundry Local supports local inference, model management, embeddings, and chat completions.
+It is designed for applications that need privacy, offline functionality, and low latency.

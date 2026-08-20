@@ -1,0 +1,8 @@
+Retrieval-Augmented Generation, also known as RAG, is a technique that combines information retrieval with generative artificial intelligence.
+
+In a RAG system, documents are converted into numerical representations called embeddings.
+When a user asks a question, the question is also converted into an embedding.
+The system compares the question embedding with document embeddings and retrieves the most relevant information.
+
+The retrieved information is then provided to a language model as context.
+This helps the model answer questions using information from the knowledge base.
